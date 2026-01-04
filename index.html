@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pod</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./stylesheet.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero__logo">
+          <img src="./assets/icons/pod-logo.svg" alt="pod logo" />
+        </div>
+
+        <div class="hero__layout">
+          <div class="hero__content">
+            <h1 class="hero__title uppercase">
+              <span class="hero__title--green block"
+                >publish your podcasts</span
+              >
+              <span class="hero__title--white block">everywhere.</span>
+            </h1>
+
+            <p class="hero__description">
+              Upload your audio to Pod with a single click. We'll then
+              distribute your podcast to Spotify, Apple Podcasts, Google
+              Podcasts, Pocket Casts and more!
+            </p>
+
+            <div class="hero__cta">
+              <form
+                action="#"
+                class="hero__form"
+                method="post"
+                onsubmit="return false;"
+              >
+                <div class="hero__form-field">
+                  <input
+                    class="hero__form-input"
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="Email address"
+                    required
+                  />
+                  <span class="hero__form-error hidden"
+                    >Oops! Please check your email</span
+                  >
+                  <input
+                    class="hero__form-submit"
+                    type="submit"
+                    value="Request Access"
+                  />
+                </div>
+              </form>
+
+              <div class="hero__platforms">
+                <div>
+                  <img src="./assets/icons/spotify.svg" alt="spotify" />
+                </div>
+                <div>
+                  <img
+                    src="./assets/icons/apple-podcasts.svg"
+                    alt="apple podcasts"
+                  />
+                </div>
+                <div>
+                  <img
+                    src="./assets/icons/google-podcasts.svg"
+                    alt="google podcasts"
+                  />
+                </div>
+                <div>
+                  <img
+                    src="./assets/icons/pocket-casts.svg"
+                    alt="pocket casts"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__image">
+            <img src="./assets/images/host.jpg" alt="podcast illustration" />
+          </div>
+        </div>
+
+        <div class="hero__dot-pattern">
+          <img src="./assets/icons/dots.svg" alt="dots pattern" />
+        </div>
+      </section>
+    </main>
+    <script>
+      document.querySelectorAll(".hero__form-input").forEach((input) => {
+        input.addEventListener("invalid", (event) => {
+          event.preventDefault();
+        });
+      });
+    </script>
+  </body>
+</html>
